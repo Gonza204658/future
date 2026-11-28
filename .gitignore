@@ -1,0 +1,39 @@
+
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Next.js
+.next/
+**/.next/
+out/
+
+# NestJS
+dist/
+**/dist/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Cobertura de pruebas
+coverage/
+.nyc_output/
+
+# Archivos temporales
+*.tsbuildinfo
